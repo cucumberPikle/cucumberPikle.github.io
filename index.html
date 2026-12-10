@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>IVERN 꿀템 모음 · 상품번호 검색</title>
+<meta name="description" content="유튜브 쇼츠에 소개한 꿀템을 상품번호(예: 001)나 상품명으로 바로 찾아보세요." />
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔍</text></svg>" />
+<style>
+  :root{
+    --bg:#f5f6f8; --surface:#ffffff; --surface-2:#f0f2f5;
+    --text:#111318; --text-2:#5b6270; --line:#e3e6eb;
+    --accent:#2563eb; --accent-soft:#eaf0ff; --accent-text:#ffffff;
+    --cta:#ff5a1f; --cta-text:#ffffff;
+    --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px -12px rgba(16,24,40,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b0d12; --surface:#14171f; --surface-2:#1b1f29;
+      --text:#f2f4f8; --text-2:#9aa2b1; --line:#252a35;
+      --accent:#4d8dff; --accent-soft:#182238; --accent-text:#0b0d12;
+      --cta:#ff6b2c; --cta-text:#ffffff;
+      --shadow:0 1px 2px rgba(0,0,0,.5),0 12px 32px -16px rgba(0,0,0,.8);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .top{position:sticky; top:0; z-index:20; backdrop-filter:saturate(180%) blur(12px);
+       background:color-mix(in srgb, var(--surface) 88%, transparent); border-bottom:1px solid var(--line);}
+  .notice{
+    background:var(--accent-soft); color:var(--accent);
+    font-size:11.5px; letter-spacing:-.01em; text-align:center;
+    padding:7px 14px; line-height:1.35; font-weight:600;
+  }
+  header{padding:14px 16px 12px; max-width:760px; margin:0 auto}
+  .brand{display:flex; align-items:center; gap:8px; margin:0 0 10px}
+  .brand h1{font-size:17px; margin:0; letter-spacing:-.02em; font-weight:800}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--cta); flex:none}
+  .brand .sub{font-size:11.5px; color:var(--text-2); margin-left:auto; font-weight:500}
+  .search{position:relative}
+  .search .ico{position:absolute; left:13px; top:50%; transform:translateY(-50%); color:var(--text-2); font-size:15px; pointer-events:none}
+  #q{
+    width:100%; padding:13px 44px 13px 38px; font-size:15px;
+    border:1px solid var(--line); border-radius:14px; background:var(--surface-2); color:var(--text);
+    outline:none; transition:border-color .15s, background .15s, box-shadow .15s;
+    font-family:inherit;
+  }
+  #q::placeholder{color:var(--text-2)}
+  #q:focus{border-color:var(--accent); background:var(--surface); box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent)}
+  #clear{
+    position:absolute; right:8px; top:50%; transform:translateY(-50%);
+    width:30px;height:30px; border:0; border-radius:50%; background:var(--line); color:var(--text-2);
+    font-size:14px; cursor:pointer; display:none; line-height:1;
+  }
+  #clear.on{display:block}
+  main{max-width:760px; margin:0 auto; padding:14px 16px 40px}
+  .meta{display:flex; align-items:center; gap:8px; margin:2px 0 12px; font-size:12.5px; color:var(--text-2)}
+  .meta b{color:var(--text); font-weight:700}
+  .meta .hint{margin-left:auto}
+  .list{display:grid; gap:12px; grid-template-columns:1fr}
+  @media (min-width:640px){ .list{grid-template-columns:1fr 1fr} }
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px;
+    animation:in .22s ease both;
+  }
+  @keyframes in{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+  .row{display:flex; align-items:center; gap:8px}
+  .code{
+    font-variant-numeric:tabular-nums; font-weight:800; font-size:13px; letter-spacing:.02em;
+    background:var(--accent-soft); color:var(--accent); padding:4px 9px; border-radius:9px; flex:none;
+  }
+  .date{font-size:11.5px; color:var(--text-2); margin-left:auto}
+  .title{font-size:16px; font-weight:700; margin:0; letter-spacing:-.02em; line-height:1.38}
+  .title a{text-decoration:none}
+  .price{font-size:15px; font-weight:800; color:var(--text)}
+  .price small{font-weight:500; color:var(--text-2); font-size:11.5px; margin-left:4px}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0; list-style:none}
+  .tags li{font-size:12px; color:var(--text-2); background:var(--surface-2); border-radius:8px; padding:4px 8px}
+  .actions{display:flex; gap:8px; margin-top:2px; flex-wrap:wrap}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:6px;
+    padding:11px 14px; border-radius:12px; font-size:13.5px; font-weight:700;
+    text-decoration:none; border:1px solid transparent; cursor:pointer; flex:1 1 auto;
+    font-family:inherit; transition:transform .06s, filter .15s;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--cta); color:var(--cta-text)}
+  .btn-ghost{background:transparent; color:var(--text); border-color:var(--line); flex:0 0 auto; padding:11px 12px}
+  .btn-ghost:hover{background:var(--surface-2)}
+  .empty{
+    text-align:center; padding:48px 20px; color:var(--text-2); background:var(--surface);
+    border:1px dashed var(--line); border-radius:var(--radius); font-size:14px;
+  }
+  .empty .big{font-size:26px; display:block; margin-bottom:8px}
+  .empty b{color:var(--text)}
+  footer{max-width:760px; margin:0 auto; padding:8px 16px 36px; color:var(--text-2); font-size:11.5px; line-height:1.6; text-align:center}
+  footer .partner{color:var(--text); font-weight:600}
+  .toast{
+    position:fixed; left:50%; bottom:28px; transform:translate(-50%,20px);
+    background:#111318; color:#fff; font-size:13px; padding:10px 16px; border-radius:999px;
+    opacity:0; pointer-events:none; transition:.2s; z-index:50;
+  }
+  .toast.on{opacity:1; transform:translate(-50%,0)}
+  .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="notice" role="note">
+    이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </div>
+  <header>
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>IVERN 꿀템 모음</h1>
+      <span class="sub">상품번호로 바로 찾기</span>
+    </div>
+    <div class="search">
+      <span class="ico">🔍</span>
+      <label class="sr" for="q">상품 검색</label>
+      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search"
+             placeholder="상품번호(예: 001) 또는 상품명 검색" />
+      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+  </header>
+</div>
+
+<main>
+  <div class="meta">
+    <span id="count">불러오는 중…</span>
+    <span class="hint">쇼츠에 나온 번호를 입력하세요</span>
+  </div>
+  <div class="list" id="list"></div>
+  <div class="empty" id="empty" hidden>
+    <span class="big">🔍</span>
+    <b id="empty-q">검색 결과가 없어요</b><br />
+    상품번호(예: 001)나 상품명 일부로 다시 찾아보세요.
+  </div>
+</main>
+
+<footer>
+  <p class="partner">쿠팡 파트너스 활동 고지</p>
+  <p>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />
+  상품 가격·재고는 판매처 사정에 따라 달라질 수 있습니다.</p>
+  <p><a href="https://www.youtube.com/@IVERN-u6r" target="_blank" rel="noopener">유튜브 채널 @IVERN-u6r</a></p>
+</footer>
+
+<div class="toast" id="toast">링크를 복사했어요</div>
+
+<script>
+(function () {
+  var listEl = document.getElementById('list');
+  var qEl = document.getElementById('q');
+  var clearEl = document.getElementById('clear');
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var emptyQ = document.getElementById('empty-q');
+  var toastEl = document.getElementById('toast');
+  var products = [];
+
+  function norm(s) {
+    return String(s == null ? '' : s).toLowerCase().replace(/[\s#]/g, '');
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function parsePrice(p) {
+    var m = String(p || '').match(/^([\d,]+)\s*원\s*(\(.*\))?$/);
+    if (!m) return { main: String(p || ''), note: '' };
+    return { main: m[1] + '원', note: m[2] ? m[2].replace(/[()]/g, '') : '' };
+  }
+  function matches(p, nq) {
+    if (!nq) return true;
+    var code = norm(p.code);
+    var digits = nq.replace(/[^0-9]/g, '');
+    if (code === nq) return true;
+    if (digits && code === digits) return true;
+    if (digits && code.indexOf(digits) === 0) return true;
+    return norm(p.title).indexOf(nq) > -1 ||
+           norm(p.summary).indexOf(nq) > -1 ||
+           norm((p.keywords || []).join(' ')).indexOf(nq) > -1;
+  }
+  function card(p) {
+    var pr = parsePrice(p.price);
+    var tags = String(p.summary || '').split('·').map(function (t) { return t.trim(); }).filter(Boolean);
+    return '<article class="card" data-code="' + esc(p.code) + '">' +
+      '<div class="row"><span class="code">No.' + esc(p.code) + '</span>' +
+        '<span class="date">' + esc(p.date) + '</span></div>' +
+      '<h2 class="title"><a href="' + esc(p.coupang_url) + '" target="_blank" rel="nofollow sponsored noopener">' + esc(p.title) + '</a></h2>' +
+      '<div class="price">' + esc(pr.main) + (pr.note ? '<small>' + esc(pr.note) + '</small>' : '') + '</div>' +
+      (tags.length ? '<ul class="tags">' + tags.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+      '<div class="actions">' +
+        '<a class="btn btn-primary" href="' + esc(p.coupang_url) + '" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>' +
+        (p.shorts_url ? '<a class="btn btn-ghost" href="' + esc(p.shorts_url) + '" target="_blank" rel="noopener">▶ 쇼츠</a>' : '') +
+        '<button class="btn btn-ghost" type="button" data-copy="' + esc(p.code) + '" title="이 상품 링크 복사">🔗</button>' +
+      '</div>' +
+    '</article>';
+  }
+  function render() {
+    var raw = qEl.value.trim();
+    var nq = norm(raw);
+    var hits = products.filter(function (p) { return matches(p, nq); });
+    listEl.innerHTML = hits.map(card).join('');
+    countEl.innerHTML = nq
+      ? '검색 결과 <b>' + hits.length + '</b>개'
+      : '전체 <b>' + products.length + '</b>개 상품';
+    emptyEl.hidden = hits.length > 0;
+    if (!hits.length) emptyQ.textContent = '“' + raw + '” 검색 결과가 없어요';
+    clearEl.classList.toggle('on', raw.length > 0);
+  }
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { toastEl.classList.remove('on'); }, 1600);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    var t = document.createElement('textarea');
+    t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t);
+    return Promise.resolve();
+  }
+
+  qEl.addEventListener('input', render);
+  clearEl.addEventListener('click', function () { qEl.value = ''; qEl.focus(); render(); });
+  listEl.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-copy]');
+    if (!b) return;
+    var code = b.getAttribute('data-copy');
+    var url = location.origin + location.pathname + '?q=' + encodeURIComponent(code);
+    copyText(url).then(function () { toast('No.' + code + ' 검색 링크를 복사했어요'); });
+  });
+
+  function fromUrl() {
+    var q = new URLSearchParams(location.search).get('q');
+    if (!q && location.hash) q = location.hash.replace(/^#/, '');
+    if (q) qEl.value = q;
+  }
+
+  fetch('products.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      products = (data.products || []).slice().sort(function (a, b) {
+        return String(b.date || '').localeCompare(String(a.date || '')) ||
+               String(b.code).localeCompare(String(a.code));
+      });
+      fromUrl();
+      render();
+    })
+    .catch(function () {
+      countEl.textContent = '상품 목록을 불러오지 못했어요';
+      emptyEl.hidden = false;
+      emptyQ.textContent = '잠시 후 새로고침해 주세요';
+    });
+})();
+</script>
+</body>
+</html>
