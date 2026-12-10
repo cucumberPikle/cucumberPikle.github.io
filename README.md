@@ -1,7 +1,7 @@
 # 오이피클 꿀템 모음 · 상품번호 검색 허브
 
 유튜브 쇼츠(`@Cucumberpikle`)에 소개한 상품을 **상품번호**(예: `001`)나 상품명으로 바로 찾는 페이지입니다.
-GitHub Pages로 배포되며, 페이지: https://ivern4461-source.github.io/
+GitHub Pages로 배포되며, 페이지: https://cucumberpikle.github.io/
 
 ## 새 상품 추가하는 법
 
@@ -22,7 +22,7 @@ GitHub Pages로 배포되며, 페이지: https://ivern4461-source.github.io/
 - `code`: 쇼츠에서 안내하는 3자리 상품번호 (`001`, `002`, …)
 - `summary`: 가운데 점(`·`)으로 구분하면 카드에 태그로 나뉘어 표시됩니다.
 - `shorts_url`: 해당 상품 쇼츠 주소 (카드의 `▶ 쇼츠` 버튼)
-- 딥링크: `https://ivern4461-source.github.io/?q=001` — 쇼츠 설명란·고정 댓글에 그대로 붙여 쓸 수 있습니다.
+- 딥링크: `https://cucumberpikle.github.io/?q=001` — 쇼츠 설명란·고정 댓글에 그대로 붙여 쓸 수 있습니다.
 
 ## 구성
 
