@@ -1,7 +1,7 @@
 {
   "channel": "오이피클",
   "channel_url": "https://www.youtube.com/@Cucumberpikle",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "products": [
     {
       "code": "001",
@@ -11,6 +11,15 @@
       "coupang_url": "https://link.coupang.com/a/jmvnobE8d2",
       "shorts_url": "https://youtube.com/shorts/NQHSHuBtkN4",
       "date": "2026-12-10"
+    },
+    {
+      "code": "002",
+      "title": "탐사 국내생산 3중 단열뽁뽁이 에어캡 무지, 10m",
+      "price": "9,680원 (2026.12.11 기준)",
+      "summary": "물만 뿌려 부착 · 3중 에어캡 · 창가 냉기 차단",
+      "coupang_url": "https://www.coupang.com/vp/products/320451654?itemId=1025435884&vendorItemId=5468543804",
+      "shorts_url": "https://youtube.com/shorts/ls5WwEtmTzs",
+      "date": "2026-12-11"
     }
   ]
 }
