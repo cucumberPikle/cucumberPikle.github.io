@@ -1,52 +1,62 @@
 {
-  "channel": "오이피클",
-  "channel_url": "https://www.youtube.com/@Cucumberpikle",
-  "updated": "2026-12-16",
-  "products": [
-    {
-      "code": "001",
-      "title": "코맥 에스프레소 커피 메이커 모카포트 6컵, 혼합색상",
-      "price": "26,000원 (2026.12.12 기준)",
-      "summary": "커피머신 없이 불 하나로 · 6컵이면 두 잔 · 리뷰 1,146개 평점 4.5",
-      "coupang_url": "https://link.coupang.com/a/joUjfYluvY",
-      "shorts_url": "https://youtube.com/shorts/FJK2y0uJfQs",
-      "date": "2026-12-12"
-    },
-    {
-      "code": "002",
-      "title": "호리병 안개 우드 사무실 탁상용 LED 초음파 가습기 400ml",
-      "price": "16,000원 (2026.12.13 기준)",
-      "summary": "물방울형 초음파 가습기 · 아로마 오일 겸용 · LED 무드등 · 타이머 · 리뷰 61개 평점 5.0",
-      "coupang_url": "https://link.coupang.com/a/jsLyPJRB7t",
-      "shorts_url": "https://youtube.com/shorts/J0wuqJk6wpY",
-      "date": "2026-12-13"
-    },
-    {
-      "code": "003",
-      "title": "키볼리 핸디 전동 우유거품기 + 거치대 (KIV-MF01, 블랙)",
-      "price": "6,240원 (2026.12.14 기준)",
-      "summary": "핸디형 전동 거품기 + 거치대 세트(KIV-MF01) · 건전지식 · 우유 거품부터 생크림 휘핑까지 · 로켓배송",
-      "coupang_url": "https://link.coupang.com/a/jsZjFboW0O",
-      "shorts_url": "https://youtube.com/shorts/Qr4z6pC-k7I",
-      "date": "2026-12-14"
-    },
-    {
-      "code": "004",
-      "title": "크리스탈클라우드 고출력 접이식 헤어 드라이어 2200W (CC-617, 화이트)",
-      "price": "18,370원 (2026.12.15 기준)",
-      "summary": "2200W 고출력 · 접이식 손잡이 · 2단 풍량·풍온 조절 · 집중노즐 · 쿠팡 상품평 2,703개 평점 5.0 · 로켓배송",
-      "coupang_url": "https://link.coupang.com/a/juDzJXAqzs",
-      "shorts_url": "https://youtube.com/shorts/qYb3TBTLna4",
-      "date": "2026-12-15"
-    },
-    {
-      "code": "005",
-      "title": "에이커 3in1 폴딩 맥세이프 무선 초경량 15W 고속 마그네틱 충전 거치대",
-      "price": "29,180원 (2026.12.16 기준)",
-      "summary": "폰·워치·이어폰 3in1 동시 충전 · 접이식 폴딩 · 15W 고속 무선충전 · 맥세이프 · 로켓배송",
-      "coupang_url": "https://link.coupang.com/a/jwhdooIgJE",
-      "shorts_url": "https://youtube.com/shorts/tyRAZlngxgQ",
-      "date": "2026-12-16"
-    }
-  ]
+ "channel": "오이피클",
+ "channel_url": "https://www.youtube.com/@Cucumberpikle",
+ "updated": "2026-12-17",
+ "products": [
+  {
+   "code": "001",
+   "title": "코맥 에스프레소 커피 메이커 모카포트 6컵, 혼합색상",
+   "price": "26,000원 (2026.12.12 기준)",
+   "summary": "커피머신 없이 불 하나로 · 6컵이면 두 잔 · 리뷰 1,146개 평점 4.5",
+   "coupang_url": "https://link.coupang.com/a/joUjfYluvY",
+   "shorts_url": "https://youtube.com/shorts/FJK2y0uJfQs",
+   "date": "2026-12-12"
+  },
+  {
+   "code": "002",
+   "title": "호리병 안개 우드 사무실 탁상용 LED 초음파 가습기 400ml",
+   "price": "16,000원 (2026.12.13 기준)",
+   "summary": "물방울형 초음파 가습기 · 아로마 오일 겸용 · LED 무드등 · 타이머 · 리뷰 61개 평점 5.0",
+   "coupang_url": "https://link.coupang.com/a/jsLyPJRB7t",
+   "shorts_url": "https://youtube.com/shorts/J0wuqJk6wpY",
+   "date": "2026-12-13"
+  },
+  {
+   "code": "003",
+   "title": "키볼리 핸디 전동 우유거품기 + 거치대 (KIV-MF01, 블랙)",
+   "price": "6,240원 (2026.12.14 기준)",
+   "summary": "핸디형 전동 거품기 + 거치대 세트(KIV-MF01) · 건전지식 · 우유 거품부터 생크림 휘핑까지 · 로켓배송",
+   "coupang_url": "https://link.coupang.com/a/jsZjFboW0O",
+   "shorts_url": "https://youtube.com/shorts/Qr4z6pC-k7I",
+   "date": "2026-12-14"
+  },
+  {
+   "code": "004",
+   "title": "크리스탈클라우드 고출력 접이식 헤어 드라이어 2200W (CC-617, 화이트)",
+   "price": "18,370원 (2026.12.15 기준)",
+   "summary": "2200W 고출력 · 접이식 손잡이 · 2단 풍량·풍온 조절 · 집중노즐 · 쿠팡 상품평 2,703개 평점 5.0 · 로켓배송",
+   "coupang_url": "https://link.coupang.com/a/juDzJXAqzs",
+   "shorts_url": "https://youtube.com/shorts/qYb3TBTLna4",
+   "date": "2026-12-15"
+  },
+  {
+   "code": "005",
+   "title": "에이커 3in1 폴딩 맥세이프 무선 초경량 15W 고속 마그네틱 충전 거치대",
+   "price": "29,180원 (2026.12.16 기준)",
+   "summary": "폰·워치·이어폰 3in1 동시 충전 · 접이식 폴딩 · 15W 고속 무선충전 · 맥세이프 · 로켓배송",
+   "coupang_url": "https://link.coupang.com/a/jwhdooIgJE",
+   "shorts_url": "https://youtube.com/shorts/tyRAZlngxgQ",
+   "date": "2026-12-16"
+  },
+  {
+   "code": "006",
+   "title": "쿠잉전자 핸디형 스팀다리미 1500W (HSI-1500GW, 화이트)",
+   "price": "18,900원 (2026.12.17 기준)",
+   "summary": "1500W 고출력 · 15초 예열 · 분리형 물통 180ml · 스테인리스 열판 · 750g · 셀프스탠딩 · 2in1 브러시·물컵 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/7849767105",
+   "coupang_url_note": "쿠팡 파트너스 단축링크 변환 전 원문 URL (2026-12-17 등록). 연상 님이 link.coupang.com 단축링크를 보내오면 교체",
+   "shorts_url": "https://youtube.com/shorts/8mHz1Py8XNI",
+   "date": "2026-12-17"
+  }
+ ]
 }
