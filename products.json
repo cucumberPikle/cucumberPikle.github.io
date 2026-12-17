@@ -1,6 +1,6 @@
 {
- "channel": "오이피클",
- "channel_url": "https://www.youtube.com/@Cucumberpikle",
+ "channel": "플러그픽",
+ "channel_url": "https://www.youtube.com/@plug_pick",
  "updated": "2026-12-17",
  "products": [
   {
@@ -57,5 +57,7 @@
    "shorts_url": "https://youtube.com/shorts/8mHz1Py8XNI",
    "date": "2026-12-17"
   }
- ]
+ ],
+ "channel_handle": "@plug_pick",
+ "brand_note": "2026-12-17 채널명 오이피클 → 플러그픽(@plug_pick)으로 변경. 허브 주소·repo 이름(cucumberpikle.github.io)은 그대로."
 }
