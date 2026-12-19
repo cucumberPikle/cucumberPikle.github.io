@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "products": [
   {
    "code": "001",
@@ -86,6 +86,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/8937510065?itemId=26085077758",
    "shorts_url": "https://youtube.com/shorts/LfvfqwoVkHY",
    "date": "2026-12-18"
+  },
+  {
+   "code": "010",
+   "title": "빈투게더 무선 전동 커피 그라인더 원두 분쇄기, 블랙",
+   "price": "19,900원 (2026.12.19 기준)",
+   "summary": "무선 전동 커피 그라인더 · 원터치 원두 분쇄 · 리뷰 113개 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/6613072877?itemId=15003520804",
+   "coupang_url_original": "https://www.coupang.com/vp/products/6613072877?itemId=15003520804",
+   "shorts_url": "https://youtube.com/shorts/CsW7qGhbIv4",
+   "date": "2026-12-19"
   }
  ],
  "channel_handle": "@plug_pick",
