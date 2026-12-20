@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "products": [
   {
    "code": "001",
@@ -106,6 +106,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/6993459655?itemId=17124172707",
    "shorts_url": "https://youtube.com/shorts/Zp9LUbs5X8o",
    "date": "2026-12-19"
+  },
+  {
+   "code": "012",
+   "title": "필립스 무선 충전식 휴대용 보풀제거기, GCA 2100/20, 블루",
+   "price": "15,730원 (2026.12.20 기준)",
+   "summary": "무선 충전식 휴대용 보풀제거기 · 리뷰 1,126개 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/7675511662?itemId=20487194633",
+   "coupang_url_original": "https://www.coupang.com/vp/products/7675511662?itemId=20487194633",
+   "shorts_url": "https://youtube.com/shorts/pwucj-A53mU",
+   "date": "2026-12-20"
   }
  ],
  "channel_handle": "@plug_pick",
