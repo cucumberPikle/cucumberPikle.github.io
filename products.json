@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "products": [
   {
    "code": "001",
@@ -126,6 +126,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/9278056668?itemId=27466700379",
    "shorts_url": "https://youtube.com/shorts/iIFODBgpwBc",
    "date": "2026-12-20"
+  },
+  {
+   "code": "014",
+   "title": "브루마 디지털 주방저울, 1kg, 블랙+아이보리, LS350",
+   "price": "10,290원 (2026.12.21 기준)",
+   "summary": "디지털 주방저울 · 1kg · 블랙+아이보리 · 리뷰 6,112개 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/1310182713?itemId=2326778294",
+   "coupang_url_original": "https://www.coupang.com/vp/products/1310182713?itemId=2326778294",
+   "shorts_url": "https://youtube.com/shorts/Lwlp-wSkzig",
+   "date": "2026-12-21"
   }
  ],
  "channel_handle": "@plug_pick",
