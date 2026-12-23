@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "products": [
   {
    "code": "001",
@@ -166,6 +166,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/9489736746?itemId=28261934036",
    "shorts_url": "https://youtube.com/shorts/-K_UrXl3iIo",
    "date": "2026-12-22"
+  },
+  {
+   "code": "018",
+   "title": "테라누보 프렌치프레스 커피메이커 350ml, Black, 1개",
+   "price": "12,500원 (2026.12.23 기준)",
+   "summary": "350ml 컴팩트 · 유리·플런저 프렌치프레스 · 종이 필터 없이 · 블랙 · 리뷰 616개 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/7971912665?itemId=22084132260",
+   "coupang_url_original": "https://www.coupang.com/vp/products/7971912665?itemId=22084132260",
+   "shorts_url": "https://youtube.com/shorts/zIKs-VOwENI",
+   "date": "2026-12-23"
   }
  ],
  "channel_handle": "@plug_pick",
