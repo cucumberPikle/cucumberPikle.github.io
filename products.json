@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "products": [
   {
    "code": "001",
@@ -186,6 +186,15 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/7829994107?itemId=21293548886",
    "shorts_url": "https://youtube.com/shorts/DR8atBY-tL8",
    "date": "2026-12-23"
+  },
+  {
+   "code": "020",
+   "title": "바겐슈타이거 슈넬 초퍼 야채다지기 500ml, 혼합색상, 1개",
+   "price": "7,120원 (2026.12.24 기준)",
+   "summary": "전기 없이 줄 당김 수동 · 500ml · 리뷰 2,199개 · 로켓배송 · 칼날 세척 주의",
+   "coupang_url": "https://www.coupang.com/vp/products/8817157189?itemId=20663396269",
+   "shorts_url": "https://youtube.com/shorts/F4QL7ZGR7mo",
+   "date": "2026-12-24"
   }
  ],
  "channel_handle": "@plug_pick",
