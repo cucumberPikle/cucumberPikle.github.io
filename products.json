@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "products": [
   {
    "code": "001",
@@ -266,6 +266,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/7515569544?itemId=19701568133&vendorItemId=90676104707",
    "shorts_url": "https://youtube.com/shorts/PdTfhHyrNYQ",
    "date": "2026-12-27"
+  },
+  {
+   "code": "028",
+   "title": "쿠비녹스 팝콘 메이커, IS-12PM",
+   "price": "19,900원 (2026.12.28 기준)",
+   "summary": "열풍식(기름 없이) · 1200W · 버튼 하나 · 뚜껑에 계량 스푼 · 과열 자동 정지 · 리뷰 1,700+ · 평점 4.5 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/1176976104?itemId=2155990467&vendorItemId=70154232381",
+   "coupang_url_original": "https://www.coupang.com/vp/products/1176976104?itemId=2155990467&vendorItemId=70154232381",
+   "shorts_url": "https://youtube.com/shorts/ZYvJPGIWkaw",
+   "date": "2026-12-28"
   }
  ],
  "channel_handle": "@plug_pick",
