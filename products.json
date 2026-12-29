@@ -1,7 +1,7 @@
 {
  "channel": "플러그픽",
  "channel_url": "https://www.youtube.com/@plug_pick",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "products": [
   {
    "code": "001",
@@ -287,6 +287,16 @@
    "coupang_url_original": "https://www.coupang.com/vp/products/66046395?itemId=222480584",
    "shorts_url": "https://youtube.com/shorts/CWbqrgJXSmU",
    "date": "2026-12-28"
+  },
+  {
+   "code": "030",
+   "title": "루크 스텐 자동타이머 계란찜기, KR-EGD1156 (1단)",
+   "price": "26,900원 (2026.12.29 기준)",
+   "summary": "350W · 스테인리스 · 7구 · 다이얼 타이머 · 자동 전원 차단 · 계량컵 포함 · 리뷰 5,700+ · 평점 4.5 · 로켓배송",
+   "coupang_url": "https://www.coupang.com/vp/products/7910483290?itemId=21703754735",
+   "coupang_url_original": "https://www.coupang.com/vp/products/7910483290?itemId=21703754735",
+   "shorts_url": "https://youtube.com/shorts/KBT0Xh2p1qY",
+   "date": "2026-12-29"
   }
  ],
  "channel_handle": "@plug_pick",
