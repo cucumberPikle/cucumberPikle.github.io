@@ -1,7 +1,7 @@
 {
   "channel": "플러그픽",
   "channel_url": "https://www.youtube.com/@plug_pick",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "products": [
     {
       "code": "001",
@@ -358,6 +358,15 @@
       "coupang_url": "https://link.coupang.com/a/jWQf17ngXI",
       "coupang_url_original": "https://www.coupang.com/vp/products/1637517413?itemId=2792732657",
       "shorts_url": "https://youtube.com/shorts/GdctSWmOyas",
+      "date": "2027-01-01"
+    },
+    {
+      "code": "037",
+      "title": "프리라벨 무선 차량용 진공 청소기 에어건, LS-3000",
+      "price": "26,900원 (2027.1.1 기준)",
+      "summary": "356g · 4,000mAh · 최대 30분대 사용 · C타입 충전 · 흡입+송풍(에어건) 노즐 교체형 · 투명 먼지통 · 리뷰 9,600+ · 평점 4.5 · 로켓배송",
+      "coupang_url": "https://www.coupang.com/vp/products/8409565251",
+      "shorts_url": "https://youtube.com/shorts/q-Yvcyfa41E",
       "date": "2027-01-01"
     }
   ],
